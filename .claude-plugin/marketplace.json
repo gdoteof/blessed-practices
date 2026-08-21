@@ -52,6 +52,12 @@
       "source": "./plugins/push-back-and-verify-assumptions",
       "version": "1.0.0",
       "description": "Treat the operator as a fellow engineer — push back on wrong premises, state assumptions explicitly, and stop rather than build something plausibly correct"
+    },
+    {
+      "name": "write-the-present-not-the-diff",
+      "source": "./plugins/write-the-present-not-the-diff",
+      "version": "1.0.0",
+      "description": "Prose states what is true now — not the claim it replaced, the measurement that disproved it, or the path that got there"
     }
   ]
 }
